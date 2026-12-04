@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://devmind-ai-dun.vercel.app/sitemap.xml
